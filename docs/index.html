@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CrawlPolicy Guard — RFC 9309 robots.txt &amp; llms.txt v2.1 Auditor</title>
+  <meta name="description" content="100% client-side IETF RFC 9309 robots.txt and llms.txt v2.1 AI crawler and Answer Engine Optimization (AEO) governance auditor.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <div class="badge">IETF RFC 9309 · llms.txt v2.1 · AI Crawler &amp; AEO Governance · 100% Client-Side</div>
+      <h1>CrawlPolicy Guard</h1>
+      <p class="subtitle">Audit your <code>robots.txt</code> and <code>/llms.txt</code> against 8 RFC 9309, AI bot governance (GPTBot, ClaudeBot, Google-Extended), and AEO rules — directly in your browser.</p>
+      <div class="actions">
+        <a class="btn primary" href="https://github.com/OnTechnologyCo/crawlpolicy-guard/releases/tag/v1.0.0" target="_blank" rel="noopener">Download CLI v1.0.0</a>
+        <a class="btn secondary" href="https://github.com/OnTechnologyCo/crawlpolicy-guard" target="_blank" rel="noopener">View on GitHub</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <div class="toolbar">
+        <h2>Interactive robots.txt &amp; llms.txt Auditor</h2>
+        <div class="btn-group">
+          <button id="loadBrokenBtn" class="btn small" type="button">Load Broken Policy</button>
+          <button id="loadCompliantBtn" class="btn small" type="button">Load AEO-Ready Policy</button>
+        </div>
+      </div>
+
+      <div class="grid-two">
+        <div>
+          <label for="robotsInput" class="field-label">robots.txt (RFC 9309)</label>
+          <textarea id="robotsInput" rows="10" spellcheck="false" placeholder="Paste robots.txt here..."></textarea>
+        </div>
+        <div>
+          <label for="llmsInput" class="field-label">/llms.txt (v2.1 Markdown)</label>
+          <textarea id="llmsInput" rows="10" spellcheck="false" placeholder="Paste llms.txt here..."></textarea>
+        </div>
+      </div>
+
+      <div class="run-row">
+        <button id="auditBtn" class="btn primary" type="button">Audit Crawl Policies</button>
+        <span id="metaBadge" class="meta-pill">llms.txt size: —</span>
+      </div>
+
+      <div id="scoreBanner" class="score-banner" role="status" aria-live="polite"></div>
+      <ul id="findingsList" class="findings-list"></ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>MIT Licensed · Built by <a href="https://github.com/OnTechnologyCo" target="_blank" rel="noopener">OnTechnologyCo</a> · Zero telemetry, zero server uploads.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

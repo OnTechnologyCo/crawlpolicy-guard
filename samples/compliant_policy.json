@@ -1,0 +1,4 @@
+{
+  "robotsTxt": "User-agent: *\nAllow: /\n\nUser-agent: GPTBot\nAllow: /docs/\n\nUser-agent: ClaudeBot\nAllow: /docs/\n\nSitemap: https://acme.example/sitemap.xml\n",
+  "llmsTxt": "# Acme Developer Platform\n\n> Fast, zero-config edge APIs and SDKs for modern SaaS teams.\n\n## Documentation\n- [Quickstart Guide](https://acme.example/docs/quickstart.md): Deploy your first API in 60 seconds\n- [Pricing & Limits](https://acme.example/docs/pricing.md): Usage-based tiers and rate limits\n"
+}

@@ -1,0 +1,4 @@
+{
+  "robotsTxt": "Disalow: /oops\nUser-agent: *\nDisallow: /\nDisallow: /admin\nSitemap: http://acme.example/sitemap.xml\n",
+  "llmsTxt": "Acme Docs without H1\nVisit http://acme.example/docs\n"
+}
